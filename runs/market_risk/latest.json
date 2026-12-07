@@ -1,17 +1,16 @@
 {
   "strategy": "E",
   "mode": "preopen_forecast",
-  "run_at": "2026-12-07 09:25:45",
+  "run_at": "2026-12-07 09:37:44",
   "trade_date": "2026-12-07",
-  "total_score": 38.0,
-  "level": "ELEVATED",
-  "level_name": "🟡 ELEVATED 警惕",
-  "advice": "大盘转弱, 新开仓降仓(单票≤25%), 收紧止损至-2%, 高位连板股回避。",
+  "total_score": 19.6,
+  "level": "LOW",
+  "level_name": "🟢 LOW 正常",
+  "advice": "大盘环境正常, 可按既定策略(A/A+/B/C/D)正常筛选执行。",
   "exit_code": 0,
   "weight_normalization": 1.087,
-  "confluence_bonus": 5.0,
+  "confluence_bonus": 0.0,
   "core_hot": [
-    "breadth",
     "overnight_us"
   ],
   "factors": {
@@ -37,17 +36,17 @@
       "skipped": false
     },
     "breadth": {
-      "score": 100.0,
+      "score": 18.1,
       "weight": 0.14,
-      "contribution": 14.0,
-      "detail": "上涨家数占比12%(651/5530, 涨停8/跌停12)",
+      "contribution": 2.53,
+      "detail": "上涨家数占比47%(2323/4930, 涨停23/跌停19)",
       "skipped": false
     },
     "limit": {
       "score": 45.0,
       "weight": 0.06,
       "contribution": 2.7,
-      "detail": "跌停12只 vs 涨停8只",
+      "detail": "跌停19只 vs 涨停23只",
       "skipped": false
     },
     "volume": {
@@ -79,31 +78,31 @@
       "skipped": true
     },
     "a50": {
-      "score": 8.7,
+      "score": 0.0,
       "weight": 0.1,
-      "contribution": 0.87,
-      "detail": "A50期指12693 -0.32%(领先指标)",
+      "contribution": 0.0,
+      "detail": "A50期指12754 +0.15%(领先指标)",
       "skipped": false
     },
     "hk": {
       "score": 0.0,
       "weight": 0.05,
       "contribution": 0.0,
-      "detail": "恒指+0.0% 恒科+0.0%",
+      "detail": "恒指+0.3% 恒科+0.0%",
       "skipped": false
     },
     "fx": {
       "score": 0.0,
       "weight": 0.07,
       "contribution": 0.0,
-      "detail": "USDCNH6.6656(-0.01%), 美元指数104.9(-0.02%)",
+      "detail": "USDCNH6.6668(+0.01%), 美元指数105.0(+0.00%)",
       "skipped": false
     },
     "commodity": {
       "score": 0.0,
       "weight": 0.03,
       "contribution": 0.0,
-      "detail": "伦敦金+0.32% / 布油+0.73%",
+      "detail": "伦敦金+0.16% / 布油+1.01%",
       "skipped": false
     }
   },
@@ -111,13 +110,13 @@
     "sse": {
       "name": "上证指数",
       "code": "000001",
-      "price": 3606.14,
+      "price": 3608.79,
       "prev": 3618.69,
       "open": 3606.14,
-      "chg_pct": -0.35,
-      "high": 3606.14,
-      "low": 3606.14,
-      "amount_wan": 814226.0
+      "chg_pct": -0.27,
+      "high": 3613.8,
+      "low": 3598.97,
+      "amount_wan": 10309362.0
     },
     "nasdaq": {
       "name": "纳斯达克",
@@ -132,7 +131,7 @@
     },
     "a50": {
       "code": "hf_CHA50CFD",
-      "price": 12693.08,
+      "price": 12753.66,
       "date": "2026-12-07",
       "prev": 12734.0,
       "high": 12821.0,
@@ -140,19 +139,19 @@
       "open": 12735.0
     },
     "usdcnh": {
-      "price_raw": 66656,
+      "price_raw": 66668,
       "prev_raw": 66664,
-      "chg_pct": -0.012000480019203064
+      "chg_pct": 0.006000240009607083
     },
     "breadth": {
-      "valid": 5530,
-      "up": 651,
-      "down": 4484,
-      "flat": 395,
-      "up_pct": 11.77,
-      "down_pct": 81.08,
-      "limit_up": 8,
-      "limit_down": 12
+      "valid": 4930,
+      "up": 2323,
+      "down": 2304,
+      "flat": 303,
+      "up_pct": 47.12,
+      "down_pct": 46.73,
+      "limit_up": 23,
+      "limit_down": 19
     }
   }
 }
