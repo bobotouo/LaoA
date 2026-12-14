@@ -1,7 +1,7 @@
 {
   "strategy": "E",
   "mode": "preopen_forecast",
-  "run_at": "2026-12-14 09:25:55",
+  "run_at": "2026-12-14 09:37:44",
   "trade_date": "2026-12-14",
   "total_score": 8.7,
   "level": "LOW",
@@ -37,14 +37,14 @@
       "score": 0.0,
       "weight": 0.14,
       "contribution": 0.0,
-      "detail": "上涨家数占比71%(3894/5502, 涨停11/跌停11)",
+      "detail": "上涨家数占比84%(4409/5246, 涨停40/跌停11)",
       "skipped": false
     },
     "limit": {
       "score": 20.0,
       "weight": 0.06,
       "contribution": 1.2,
-      "detail": "跌停11只 vs 涨停11只",
+      "detail": "跌停11只 vs 涨停40只",
       "skipped": false
     },
     "volume": {
@@ -79,28 +79,28 @@
       "score": 0.0,
       "weight": 0.1,
       "contribution": 0.0,
-      "detail": "A50期指12705 +0.38%(领先指标)",
+      "detail": "A50期指12664 +0.05%(领先指标)",
       "skipped": false
     },
     "hk": {
       "score": 0.0,
       "weight": 0.05,
       "contribution": 0.0,
-      "detail": "恒指+0.0% 恒科+0.0%",
+      "detail": "恒指+0.7% 恒科+1.4%",
       "skipped": false
     },
     "fx": {
       "score": 0.0,
       "weight": 0.07,
       "contribution": 0.0,
-      "detail": "USDCNH6.6834(-0.03%), 美元指数105.5(+0.00%)",
+      "detail": "USDCNH6.6828(-0.04%), 美元指数105.5(+0.00%)",
       "skipped": false
     },
     "commodity": {
       "score": 0.0,
       "weight": 0.03,
       "contribution": 0.0,
-      "detail": "伦敦金+0.14% / 布油+0.75%",
+      "detail": "伦敦金-0.15% / 布油+0.74%",
       "skipped": false
     }
   },
@@ -108,13 +108,13 @@
     "sse": {
       "name": "上证指数",
       "code": "000001",
-      "price": 3630.06,
+      "price": 3640.85,
       "prev": 3629.1,
       "open": 3630.06,
-      "chg_pct": 0.03,
-      "high": 3630.06,
+      "chg_pct": 0.32,
+      "high": 3643.37,
       "low": 3630.06,
-      "amount_wan": 662630.0
+      "amount_wan": 11090567.0
     },
     "nasdaq": {
       "name": "纳斯达克",
@@ -129,7 +129,7 @@
     },
     "a50": {
       "code": "hf_CHA50CFD",
-      "price": 12704.9,
+      "price": 12663.87,
       "date": "2026-12-14",
       "prev": 12657.0,
       "high": 12749.0,
@@ -137,18 +137,18 @@
       "open": 12659.0
     },
     "usdcnh": {
-      "price_raw": 66834,
+      "price_raw": 66828,
       "prev_raw": 66856,
-      "chg_pct": -0.03290654541103777
+      "chg_pct": -0.04188105779585616
     },
     "breadth": {
-      "valid": 5502,
-      "up": 3894,
-      "down": 987,
-      "flat": 621,
-      "up_pct": 70.77,
-      "down_pct": 17.94,
-      "limit_up": 11,
+      "valid": 5246,
+      "up": 4409,
+      "down": 658,
+      "flat": 179,
+      "up_pct": 84.04,
+      "down_pct": 12.54,
+      "limit_up": 40,
       "limit_down": 11
     }
   }
