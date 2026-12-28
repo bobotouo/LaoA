@@ -1,66 +1,67 @@
 {
   "strategy": "E",
   "mode": "preopen_forecast",
-  "run_at": "2026-12-25 09:38:07",
-  "trade_date": "2026-12-25",
-  "total_score": 15.0,
-  "level": "LOW",
-  "level_name": "🟢 LOW 正常",
-  "advice": "大盘环境正常, 可按既定策略(A/A+/B/C/D)正常筛选执行。",
+  "run_at": "2026-12-28 09:25:53",
+  "trade_date": "2026-12-28",
+  "total_score": 43.7,
+  "level": "ELEVATED",
+  "level_name": "🟡 ELEVATED 警惕",
+  "advice": "大盘转弱, 新开仓降仓(单票≤25%), 收紧止损至-2%, 高位连板股回避。",
   "exit_code": 0,
-  "weight_normalization": 1.163,
-  "confluence_bonus": 0.0,
+  "weight_normalization": 1.087,
+  "confluence_bonus": 5.0,
   "core_hot": [
-    "trend"
+    "trend",
+    "breadth"
   ],
   "factors": {
     "trend": {
       "score": 85.0,
       "weight": 0.12,
       "contribution": 10.2,
-      "detail": "上证3584 <MA10/<MA20/<MA60/MA10<MA20",
+      "detail": "上证3558 <MA10/<MA20/<MA60/MA10<MA20",
       "skipped": false
     },
     "momentum": {
-      "score": 0.0,
+      "score": 10.0,
       "weight": 0.08,
-      "contribution": 0.0,
-      "detail": "5日-0.9% / 20日+3.1%",
+      "contribution": 0.8,
+      "detail": "5日-1.7% / 20日-1.4%",
       "skipped": false
     },
     "drawdown": {
-      "score": 19.5,
+      "score": 30.3,
       "weight": 0.07,
-      "contribution": 1.36,
-      "detail": "距20日高点-2.8%",
+      "contribution": 2.12,
+      "detail": "距20日高点-3.5%",
       "skipped": false
     },
     "breadth": {
-      "score": 0.0,
+      "score": 100.0,
       "weight": 0.14,
-      "contribution": 0.0,
-      "detail": "未扫描(--fast)",
+      "contribution": 14.0,
+      "detail": "上涨家数占比16%(862/5457, 涨停7/跌停37)",
       "skipped": false
     },
     "limit": {
-      "score": 0.0,
-      "weight": 0.0,
-      "contribution": 0.0,
-      "detail": "未扫描",
-      "skipped": true
+      "score": 100.0,
+      "weight": 0.06,
+      "contribution": 6.0,
+      "detail": "跌停37只 vs 涨停7只",
+      "skipped": false
     },
     "volume": {
-      "score": 0.0,
+      "score": 0.8,
       "weight": 0.04,
-      "contribution": 0.0,
-      "detail": "量能比5日均量0.94x, 指数+0.1%",
+      "contribution": 0.03,
+      "detail": "量能比5日均量0.95x, 指数-0.7%",
       "skipped": false
     },
     "volatility": {
       "score": 0.0,
       "weight": 0.04,
       "contribution": 0.0,
-      "detail": "5日均振幅0.82%(基线1.19), 跳空0.01%",
+      "detail": "5日均振幅0.87%(基线1.05), 跳空0.16%",
       "skipped": false
     },
     "overnight_us": {
@@ -78,31 +79,31 @@
       "skipped": true
     },
     "a50": {
-      "score": 0.0,
+      "score": 25.0,
       "weight": 0.1,
-      "contribution": 0.0,
-      "detail": "A50期指12768 +0.61%(领先指标)",
+      "contribution": 2.5,
+      "detail": "A50期指12516 -0.55%(领先指标)",
       "skipped": false
     },
     "hk": {
       "score": 0.0,
       "weight": 0.05,
       "contribution": 0.0,
-      "detail": "恒指+0.5% 恒科+0.8%",
+      "detail": "恒指+0.0% 恒科+0.0%",
       "skipped": false
     },
     "fx": {
       "score": 0.0,
       "weight": 0.07,
       "contribution": 0.0,
-      "detail": "USDCNH6.6809(+0.01%), 美元指数106.1(+0.00%)",
+      "detail": "USDCNH6.6866(+0.04%), 美元指数106.2(+0.00%)",
       "skipped": false
     },
     "commodity": {
-      "score": 45.0,
+      "score": 0.0,
       "weight": 0.03,
-      "contribution": 1.35,
-      "detail": "伦敦金+0.97% / 布油-0.61%",
+      "contribution": 0.0,
+      "detail": "伦敦金-0.23% / 布油-1.00%",
       "skipped": false
     }
   },
@@ -110,13 +111,13 @@
     "sse": {
       "name": "上证指数",
       "code": "000001",
-      "price": 3595.07,
-      "prev": 3583.72,
-      "open": 3577.83,
-      "chg_pct": 0.32,
-      "high": 3595.68,
-      "low": 3577.83,
-      "amount_wan": 6756259.0
+      "price": 3548.47,
+      "prev": 3557.74,
+      "open": 3548.47,
+      "chg_pct": -0.26,
+      "high": 3548.47,
+      "low": 3548.47,
+      "amount_wan": 402693.0
     },
     "nasdaq": {
       "name": "纳斯达克",
@@ -131,18 +132,27 @@
     },
     "a50": {
       "code": "hf_CHA50CFD",
-      "price": 12767.56,
-      "date": "2026-12-25",
-      "prev": 12690.0,
-      "high": 12774.0,
-      "low": 12637.0,
-      "open": 12688.0
+      "price": 12515.78,
+      "date": "2026-12-28",
+      "prev": 12585.0,
+      "high": 12585.0,
+      "low": 12514.0,
+      "open": 12571.0
     },
     "usdcnh": {
-      "price_raw": 66809,
-      "prev_raw": 66799,
-      "chg_pct": 0.014970283986293076
+      "price_raw": 66866,
+      "prev_raw": 66841,
+      "chg_pct": 0.03740219326462402
     },
-    "breadth": null
+    "breadth": {
+      "valid": 5457,
+      "up": 862,
+      "down": 4015,
+      "flat": 580,
+      "up_pct": 15.8,
+      "down_pct": 73.58,
+      "limit_up": 7,
+      "limit_down": 37
+    }
   }
 }
