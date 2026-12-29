@@ -1,0 +1,157 @@
+{
+  "strategy": "E",
+  "mode": "preopen_forecast",
+  "run_at": "2026-12-29 09:25:57",
+  "trade_date": "2026-12-29",
+  "total_score": 27.0,
+  "level": "LOW",
+  "level_name": "🟢 LOW 正常",
+  "advice": "大盘环境正常, 可按既定策略(A/A+/B/C/D)正常筛选执行。",
+  "exit_code": 0,
+  "weight_normalization": 1.087,
+  "confluence_bonus": 0.0,
+  "core_hot": [
+    "trend"
+  ],
+  "factors": {
+    "trend": {
+      "score": 85.0,
+      "weight": 0.12,
+      "contribution": 10.2,
+      "detail": "上证3554 <MA10/<MA20/<MA60/MA10<MA20",
+      "skipped": false
+    },
+    "momentum": {
+      "score": 14.1,
+      "weight": 0.08,
+      "contribution": 1.13,
+      "detail": "5日-1.9% / 20日-3.3%",
+      "skipped": false
+    },
+    "drawdown": {
+      "score": 32.0,
+      "weight": 0.07,
+      "contribution": 2.24,
+      "detail": "距20日高点-3.6%",
+      "skipped": false
+    },
+    "breadth": {
+      "score": 33.7,
+      "weight": 0.14,
+      "contribution": 4.72,
+      "detail": "上涨家数占比43%(2312/5389, 涨停8/跌停28)",
+      "skipped": false
+    },
+    "limit": {
+      "score": 70.0,
+      "weight": 0.06,
+      "contribution": 4.2,
+      "detail": "跌停28只 vs 涨停8只",
+      "skipped": false
+    },
+    "volume": {
+      "score": 1.2,
+      "weight": 0.04,
+      "contribution": 0.05,
+      "detail": "量能比5日均量0.96x, 指数-0.1%",
+      "skipped": false
+    },
+    "volatility": {
+      "score": 0.0,
+      "weight": 0.04,
+      "contribution": 0.0,
+      "detail": "5日均振幅0.84%(基线0.96), 跳空0.26%",
+      "skipped": false
+    },
+    "overnight_us": {
+      "score": 14.3,
+      "weight": 0.12,
+      "contribution": 1.72,
+      "detail": "纳指-0.4% 道指-0.1% 标普-0.2%",
+      "skipped": false
+    },
+    "vix": {
+      "score": 0.0,
+      "weight": 0.0,
+      "contribution": 0.0,
+      "detail": "无新鲜数据(自动剔除)",
+      "skipped": true
+    },
+    "a50": {
+      "score": 0.0,
+      "weight": 0.1,
+      "contribution": 0.0,
+      "detail": "A50期指12590 +0.58%(领先指标)",
+      "skipped": false
+    },
+    "hk": {
+      "score": 0.0,
+      "weight": 0.05,
+      "contribution": 0.0,
+      "detail": "恒指+0.0% 恒科+0.0%",
+      "skipped": false
+    },
+    "fx": {
+      "score": 0.0,
+      "weight": 0.07,
+      "contribution": 0.0,
+      "detail": "USDCNH6.6799(-0.04%), 美元指数106.4(-0.04%)",
+      "skipped": false
+    },
+    "commodity": {
+      "score": 20.0,
+      "weight": 0.03,
+      "contribution": 0.6,
+      "detail": "伦敦金+0.50% / 布油+1.04%",
+      "skipped": false
+    }
+  },
+  "context": {
+    "sse": {
+      "name": "上证指数",
+      "code": "000001",
+      "price": 3554.26,
+      "prev": 3553.67,
+      "open": 3554.26,
+      "chg_pct": 0.02,
+      "high": 3554.26,
+      "low": 3554.26,
+      "amount_wan": 278921.0
+    },
+    "nasdaq": {
+      "name": "纳斯达克",
+      "code": ".IXIC",
+      "price": 25090.63,
+      "prev": 25187.15,
+      "open": 25031.82,
+      "chg_pct": -0.38,
+      "high": 25107.08,
+      "low": 24879.4,
+      "amount_wan": 182590598912983.0
+    },
+    "a50": {
+      "code": "hf_CHA50CFD",
+      "price": 12590.31,
+      "date": "2026-12-29",
+      "prev": 12518.0,
+      "high": 12609.0,
+      "low": 12523.0,
+      "open": 12529.0
+    },
+    "usdcnh": {
+      "price_raw": 66799,
+      "prev_raw": 66824,
+      "chg_pct": -0.03741170836825125
+    },
+    "breadth": {
+      "valid": 5389,
+      "up": 2312,
+      "down": 2100,
+      "flat": 977,
+      "up_pct": 42.9,
+      "down_pct": 38.97,
+      "limit_up": 8,
+      "limit_down": 28
+    }
+  }
+}
